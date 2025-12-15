@@ -1,0 +1,59 @@
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  width: 100%;
+  max-width: 800px;
+}
+
+.monthly-chart {
+  width: 100%;
+  display: flex;
+  justify-content: center; /* center horizontally in page */
+  margin: 20px auto; /* spacing above/below */
+  z-index: 0;
+  padding: 12px; /* ensure it doesn't touch other elements */
+  box-sizing: border-box;
+}
+
+.monthly-chart-inner {
+  width: 100%;
+  max-width: 720px; /* keep chart centered and constrained */
+  padding: 18px 20px; /* inner padding */
+  border-radius: 10px;
+  background: rgba(255,255,255,0.02);
+  box-shadow: 0 1px 6px rgba(0,0,0,0.04);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.monthly-chart-bars {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  align-items: flex-end;
+}
+
+.monthly-chart-inner h3 {
+  margin: 0 0 12px 0;
+  padding-bottom: 30px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.transactions {
+  margin-top: 20px;
+}
+
+.form-container textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.parsed, .response {
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
